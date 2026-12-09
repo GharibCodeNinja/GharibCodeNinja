@@ -21,10 +21,10 @@
 
 ## 🛠️ Tech
 
-**AI and automation:** Python, LangChain, RAG, TensorFlow Lite, audio classification, DSP
-**Backend:** Java, Spring Boot, Node.js, Express, REST APIs, Docker
-**Frontend and mobile:** React, Next.js, Tailwind CSS, Flutter, Dart
-**Data:** PostgreSQL, MySQL, MongoDB, Redis, Neo4j, Elasticsearch
+- **AI and automation:** Python, LangChain, RAG, TensorFlow Lite, audio classification, DSP
+- **Backend:** Java, Spring Boot, Node.js, Express, REST APIs, Docker
+- **Frontend and mobile:** React, Next.js, Tailwind CSS, Flutter, Dart
+- **Data:** PostgreSQL, MySQL, MongoDB, Redis, Neo4j, Elasticsearch
 
 ## 💼 Experience
 
